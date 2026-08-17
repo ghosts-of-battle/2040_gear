@@ -1,0 +1,11 @@
+name = "2040 Gear";
+picture = "newlogo.png";
+description = "2040 Gear";
+logo = "logo_256.paa";
+logoOver = "logo_256_g.paa";
+tooltip = "2040 Gear";
+tooltipOwned = "2040 Gear";
+overview = "2040 Gear";
+author = "YonV";
+overviewPicture = "logo_256.paa";
+dir = "@2040_gear";

@@ -1,0 +1,23 @@
+name = "2040 Gear"
+mainprefix = "z"
+prefix = "g2040_gear"
+
+[files]
+include = [
+    "mod.cpp",
+    "README.md",
+    "LICENSE",
+    "newlogo.png",
+    "logo_256_g.paa",
+    "logo_256.paa"
+]
+
+# Source material that must never reach a PBO.
+exclude = ["*.psd", "*.png", "*.tga", "*.py", "*.pyc", "__pycache__"]
+
+[version]
+path = "addons/main/script_version.hpp"
+git_hash = 0
+
+[properties]
+author = "Ghosts of Battle"
